@@ -7,7 +7,7 @@ This page is the landing page — start here.
 
 - **Proposal document:** [`proposal.md`](../blob/main/proposal.md)
 - **Project Board:** _[link]_
-- **Issue tracker:** _[link to Issues tab, filtered by open]_
+- **Issue tracker:** [Link (Filtered By Open)](https://github.com/StevePhan412/CSCI-8420-Group-2/issues)
 - **Chosen open-source software:** _pending — see [Issue #1](../issues/1)_
 
 ## Team & Roles
