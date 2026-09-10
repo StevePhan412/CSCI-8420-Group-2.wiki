@@ -42,7 +42,7 @@ Grading also factors in **how the team actually collaborates** — issue/PR acti
 - **Board columns:** Todo → In Progress → In Review → Done
 - **Every task is an issue**, linked to a board card. See the open issues list for the full breakdown (project selection, repo setup, diagram, threats/features, motivation, OSS stats, license/contribution, security history, reflection, final assembly).
 - **Before closing an issue:** leave a comment summarizing what was done, and get at least one other teammate's comment/review on the linked PR or content before moving the card to Done.
-- **Communication:** _[Slack / Discord / GroupMe — fill in]_
+- **Communication:** Discord
 - **Meeting cadence:** _[fill in, e.g. weekly sync, day/time]_
 
 ## Other Wiki Pages
